@@ -1,0 +1,6 @@
+{
+  "name": "Auto Clicker",
+  "description": "Lightweight, no-root Android tap and swipe automation utility powered by AccessibilityService and floating overlays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

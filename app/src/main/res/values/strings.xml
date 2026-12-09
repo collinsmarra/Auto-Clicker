@@ -1,0 +1,172 @@
+<resources>
+    <string name="app_name">Auto Clicker</string>
+
+    <!-- Bottom Navigation Pages -->
+    <string name="nav_home">Home</string>
+    <string name="nav_setup">Setup</string>
+    <string name="nav_controls">Controls</string>
+
+    <!-- Accessibility Service Metadata -->
+    <string name="accessibility_service_label">Auto Clicker Gesture Service</string>
+    <string name="accessibility_service_summary">Performs user-configured taps and swipes only when started by you.</string>
+    <string name="accessibility_service_description">Auto Clicker uses Android AccessibilityService solely to dispatch the taps and swipes you explicitly configure. It does not read screen content, capture passwords, or collect personal data. You can pause, stop, or disable this service at any time.</string>
+
+    <!-- Prominent Disclosure -->
+    <string name="disclosure_accessibility_title">Accessibility Service Disclosure</string>
+    <string name="disclosure_accessibility_body">Auto Clicker requires Android Accessibility Service permission exclusively to perform the repetitive taps and swipes that you configure.\n\n• Only simulates gestures you explicitly set up.\n• You control when automation starts, pauses, or stops.\n• Does not read screen content, view window text, or collect personal data.\n• You can disable this permission in Android Settings at any time.</string>
+    <string name="disclosure_decline">Decline</string>
+    <string name="disclosure_agree_continue">Agree &amp; Continue</string>
+
+    <!-- Overlay Permission Onboarding -->
+    <string name="disclosure_overlay_title">Display Over Other Apps</string>
+    <string name="disclosure_overlay_body">Auto Clicker needs the \"Display over other apps\" permission to show the floating Play/Pause control bar and draggable numbered tap/swipe markers while you use other apps.\n\nYou can close the overlay or revoke this permission at any time.</string>
+    <string name="disclosure_open_settings">Open Settings</string>
+    <string name="overlay_settings_unavailable">Unable to open overlay permission settings on this device.</string>
+    <string name="overlay_permission_required_toast">Grant Display over other apps permission to launch the floating controller.</string>
+    <string name="accessibility_permission_required_toast">Enable the Accessibility Gesture Service before running automation.</string>
+
+    <!-- Home Page -->
+    <string name="foundation_subtitle">Precision tap &amp; swipe utility</string>
+    <string name="status_ready_pill">Ready</string>
+    <string name="status_setup_needed_pill">Setup Needed</string>
+    <string name="hero_kicker_idle">FLOATING AUTOMATION</string>
+    <string name="hero_kicker_active">OVERLAY ACTIVE ON SCREEN</string>
+    <string name="hero_title_ready">Ready to Automate</string>
+    <string name="hero_title_setup">Finish 2-Step Setup</string>
+    <string name="hero_title_active">Floating Bar Running</string>
+    <string name="hero_subtitle_ready">Launch the floating controller to place numbered tap markers or swipe paths over any app.</string>
+    <string name="hero_subtitle_setup">Enable Accessibility Gesture Service and Floating Overlay permission to activate your clicker.</string>
+    <string name="hero_subtitle_active">Switch to any app, position your numbered targets, and press Play on the floating bar.</string>
+    <string name="hero_cta_launch">Launch Floating Clicker</string>
+    <string name="hero_cta_setup">Complete Setup</string>
+    <string name="hero_cta_close">Close Floating Overlay</string>
+
+    <string name="section_modes">Automation Modes</string>
+    <string name="mode_quick_title">Quick Mode</string>
+    <string name="mode_quick_desc">Single tap marker with instant start and zero script setup.</string>
+    <string name="mode_quick_cta">Start Quick</string>
+    <string name="mode_multi_title">Multi &amp; Swipe</string>
+    <string name="mode_multi_desc">Chain numbered tap targets and linear swipe paths sequentially.</string>
+    <string name="mode_multi_cta">Start Multi</string>
+
+    <string name="setup_banner_ready_title">All permissions granted</string>
+    <string name="setup_banner_ready_desc">Accessibility gesture service and floating overlay are ready.</string>
+    <string name="setup_banner_missing_title">Setup required (%1$d of 2 ready)</string>
+    <string name="setup_banner_missing_desc">Tap to open the Setup page and grant missing permissions.</string>
+
+    <string name="section_live_status">Live Engine Status</string>
+    <string name="metric_engine_label">Engine</string>
+    <string name="metric_actions_label">Actions</string>
+    <string name="metric_interval_label">Interval</string>
+    <string name="metric_interval_value">%1$d ms</string>
+    <string name="action_stop_current_run">Stop Active Run</string>
+
+    <!-- Setup Page -->
+    <string name="setup_page_title">Permissions &amp; Setup</string>
+    <string name="setup_page_subtitle">Grant both system permissions once so Auto Clicker can float over apps and dispatch your gestures.</string>
+    <string name="setup_progress_label">%1$d of 2 required permissions ready</string>
+    <string name="card_service_title">Accessibility Gesture Service</string>
+    <string name="status_service_connected">Connected</string>
+    <string name="status_service_disconnected">Required</string>
+    <string name="service_description_connected">Gesture dispatcher is active. No screen content is monitored while idle or running.</string>
+    <string name="service_description_disconnected">Dispatches only the taps and swipes you explicitly configure. Never inspects screen text or passwords.</string>
+    <string name="action_enable_accessibility">Enable Accessibility Service</string>
+    <string name="action_accessibility_settings">Manage in Settings</string>
+
+    <string name="card_overlay_permission_title">Floating Overlay Permission</string>
+    <string name="status_overlay_granted">Granted</string>
+    <string name="status_overlay_missing">Required</string>
+    <string name="overlay_description_granted">Floating controls and target markers can be displayed over other apps.</string>
+    <string name="overlay_description_missing">Allows the draggable Play/Pause bar and numbered targets to stay accessible while you use other apps.</string>
+    <string name="action_grant_overlay">Grant Overlay Permission</string>
+    <string name="action_overlay_settings">Overlay Settings</string>
+
+    <string name="card_notification_title">Overlay Status Notification</string>
+    <string name="status_notification_allowed">Allowed</string>
+    <string name="status_notification_optional">Recommended</string>
+    <string name="notification_perm_desc_granted">Active foreground status notification is enabled with one-tap Stop and Close actions.</string>
+    <string name="notification_perm_desc_missing">Allow notifications on Android 13+ to access quick Stop and Close buttons from your shade.</string>
+    <string name="action_allow_notifications">Allow Notifications</string>
+
+    <string name="privacy_card_title">Privacy-First Architecture</string>
+    <string name="privacy_card_body">Auto Clicker runs 100% locally on your device. It requires no account, performs zero background networking, and never reads screen content through AccessibilityService.</string>
+
+    <!-- Controls Page -->
+    <string name="controls_page_title">Default Controls</string>
+    <string name="controls_page_subtitle">Configure default timing, stop limits, and battery safeguards applied to your floating overlay.</string>
+    <string name="card_timing_title">Timing &amp; Speed</string>
+    <string name="preset_100ms">100 ms</string>
+    <string name="preset_250ms">250 ms</string>
+    <string name="preset_500ms">500 ms</string>
+    <string name="preset_1000ms">1000 ms</string>
+    <string name="card_stop_rules_title">Execution Limits</string>
+    <string name="card_battery_title">Battery &amp; Thermal Protection</string>
+    <string name="action_save_defaults">Save Default Settings</string>
+    <string name="toast_defaults_saved">Default automation settings saved.</string>
+    <string name="card_guide_title">Floating Overlay Quick Guide</string>
+    <string name="guide_bullet_1">• Drag the top grip bar to reposition the floating panel anywhere.</string>
+    <string name="guide_bullet_2">• Tap any numbered marker (1, 2S/2E) to edit its hold/swipe duration and delay.</string>
+    <string name="guide_bullet_3">• Markers automatically become touch-transparent while running so gestures pass straight through.</string>
+
+    <!-- Engine States -->
+    <string name="engine_state_idle">Idle</string>
+    <string name="engine_state_running">Running</string>
+    <string name="engine_state_paused">Paused</string>
+    <string name="engine_state_stopped">Stopped</string>
+    <string name="engine_state_error">Error</string>
+    <string name="accessibility_settings_unavailable">Unable to open Accessibility Settings on this device.</string>
+
+    <!-- Floating Overlay Content Descriptions & Controls -->
+    <string name="cd_drag_panel">Drag floating control panel</string>
+    <string name="cd_play_automation">Start automation</string>
+    <string name="cd_pause_automation">Pause automation</string>
+    <string name="cd_stop_automation">Stop automation</string>
+    <string name="cd_add_tap">Add tap target</string>
+    <string name="cd_add_swipe">Add swipe route</string>
+    <string name="cd_remove_target">Remove last target</string>
+    <string name="cd_overlay_settings">Automation settings</string>
+    <string name="cd_collapse_panel">Collapse control panel</string>
+    <string name="cd_expand_panel">Expand control panel</string>
+    <string name="cd_close_overlay">Close floating overlay</string>
+
+    <!-- Foreground Notification -->
+    <string name="notification_channel_name">Auto Clicker Overlay</string>
+    <string name="notification_channel_desc">Keeps the floating Auto Clicker controls responsive while you use other apps.</string>
+    <string name="notification_title">Auto Clicker Overlay Active</string>
+    <string name="notification_body_idle">Floating controller ready. Tap Close to exit.</string>
+    <string name="notification_body_running">Automation running (%1$d actions completed).</string>
+    <string name="notification_body_paused">Automation paused (%1$d actions completed).</string>
+    <string name="notification_action_stop_run">Stop Run</string>
+    <string name="notification_action_close">Close Overlay</string>
+
+    <!-- Overlay Settings & Target Config Cards -->
+    <string name="overlay_settings_title">Automation Settings</string>
+    <string name="label_default_interval_ms">Default Interval (ms)</string>
+    <string name="label_stop_condition">Stop Condition</string>
+    <string name="option_stop_infinite">Run until stopped</string>
+    <string name="option_stop_loops">Stop after loops</string>
+    <string name="option_stop_duration">Stop after timer (seconds)</string>
+    <string name="label_loop_count">Loop count</string>
+    <string name="label_duration_seconds">Duration (seconds)</string>
+    <string name="label_battery_saver">Battery Saver Mode (min 100ms)</string>
+    <string name="label_stop_screen_off">Auto-stop when screen turns off</string>
+    <string name="label_stop_low_battery">Auto-stop on low battery</string>
+    <string name="label_low_battery_percent">Low-battery threshold (%)</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete_target">Delete</string>
+
+    <string name="target_config_tap_title">Tap Target #%1$d</string>
+    <string name="target_config_swipe_title">Swipe Route #%1$d</string>
+    <string name="label_tap_hold_ms">Hold duration (ms)</string>
+    <string name="label_swipe_duration_ms">Swipe duration (ms)</string>
+    <string name="label_target_delay_ms">Delay after action (ms, blank = default)</string>
+    <string name="label_timing_variation_ms">Timing variation (± ms)</string>
+    <string name="label_coord_variation_px">Coordinate variation (± px)</string>
+
+    <!-- Overlay Feedback Toasts -->
+    <string name="toast_no_targets">Add at least one tap or swipe target first.</string>
+    <string name="toast_service_not_ready">Enable Auto Clicker in Accessibility Settings first.</string>
+    <string name="toast_max_targets_reached">Maximum number of targets reached.</string>
+    <string name="toast_overlay_started">Floating Auto Clicker active.</string>
+</resources>

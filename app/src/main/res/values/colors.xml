@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#0284C7</color>
+    <color name="brand_primary_dark">#0369A1</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#E0F2FE</color>
+    <color name="brand_on_primary_container">#0C4A6E</color>
+
+    <color name="brand_secondary">#0F172A</color>
+    <color name="brand_on_secondary">#F8FAFC</color>
+
+    <color name="surface_background">#F4F7FB</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_card_tonal">#EFF5FB</color>
+    <color name="surface_nav_bar">#FFFFFF</color>
+    <color name="surface_border">#E2E8F0</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="hero_start">#0B132B</color>
+    <color name="hero_mid">#0F294A</color>
+    <color name="hero_end">#0369A1</color>
+    <color name="hero_text_primary">#FFFFFF</color>
+    <color name="hero_text_secondary">#BAE6FD</color>
+    <color name="hero_chip_bg">#26FFFFFF</color>
+
+    <color name="status_active">#059669</color>
+    <color name="status_active_bg">#D1FAE5</color>
+    <color name="status_warning">#D97706</color>
+    <color name="status_warning_bg">#FEF3C7</color>
+    <color name="status_inactive">#64748B</color>
+    <color name="status_inactive_bg">#E2E8F0</color>
+    <color name="status_error">#DC2626</color>
+    <color name="status_error_bg">#FEE2E2</color>
+
+    <color name="accent_emerald_bg">#ECFDF5</color>
+    <color name="accent_cyan_bg">#E0F2FE</color>
+    <color name="accent_amber_bg">#FFFBEB</color>
+
+    <color name="ic_launcher_background_color">#0F172A</color>
+</resources>

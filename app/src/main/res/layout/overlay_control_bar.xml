@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/overlayPanelRoot"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_overlay_panel"
+    android:elevation="6dp"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingHorizontal="6dp"
+    android:paddingVertical="8dp">
+
+    <!-- Drag grip handle -->
+    <ImageView
+        android:id="@+id/btnDragHandle"
+        android:layout_width="40dp"
+        android:layout_height="24dp"
+        android:contentDescription="@string/cd_drag_panel"
+        android:padding="2dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_drag_handle" />
+
+    <!-- Primary Play / Pause button (always visible, even when collapsed) -->
+    <ImageButton
+        android:id="@+id/btnPlayPause"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/bg_overlay_play_button"
+        android:contentDescription="@string/cd_play_automation"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_play" />
+
+    <!-- Dedicated immediate Stop button (shown whenever Running or Paused) -->
+    <ImageButton
+        android:id="@+id/btnStop"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_overlay_stop_button"
+        android:contentDescription="@string/cd_stop_automation"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_stop"
+        android:visibility="gone" />
+
+    <!-- Collapsible tool controls -->
+    <LinearLayout
+        android:id="@+id/expandedControlsContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <ImageButton
+            android:id="@+id/btnAddTap"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_overlay_button"
+            android:contentDescription="@string/cd_add_tap"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_add_tap" />
+
+        <ImageButton
+            android:id="@+id/btnAddSwipe"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_overlay_button"
+            android:contentDescription="@string/cd_add_swipe"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_add_swipe" />
+
+        <ImageButton
+            android:id="@+id/btnRemoveTarget"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_overlay_button"
+            android:contentDescription="@string/cd_remove_target"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_remove_target" />
+
+        <ImageButton
+            android:id="@+id/btnSettings"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_overlay_button"
+            android:contentDescription="@string/cd_overlay_settings"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_settings" />
+
+        <ImageButton
+            android:id="@+id/btnCloseOverlay"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_overlay_button"
+            android:contentDescription="@string/cd_close_overlay"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_close" />
+    </LinearLayout>
+
+    <!-- Collapse / Expand toggle -->
+    <ImageButton
+        android:id="@+id/btnToggleCollapse"
+        android:layout_width="44dp"
+        android:layout_height="36dp"
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_overlay_button"
+        android:contentDescription="@string/cd_collapse_panel"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_collapse" />
+
+</LinearLayout>
